@@ -67,10 +67,17 @@
                     :font
                     "IBM Plex Mono 15")
 
-(use-package kanagawa-themes
+(use-package modus-themes
   :demand t
+  :custom
+  (modus-themes-to-toggle '(modus-vivendi modus-operandi-tinted))
+  (modus-themes-common-palette-overrides
+   '((bg-line-number-active bg-main)
+     (bg-line-number-inactive bg-main)
+     (fringe unspecified)))
   :config
-  (load-theme 'kanagawa-wave t))
+  (modus-themes-load-theme 'modus-vivendi)
+  (define-key global-map (kbd "<f5>") #'modus-themes-toggle))
 
 ;; Dired
 (use-package dired-x
