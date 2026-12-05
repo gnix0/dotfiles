@@ -67,17 +67,14 @@
                     :font
                     "IBM Plex Mono 15")
 
-(use-package modus-themes
+;; (use-package gruber-darker-theme
+;;   :demand t
+;;   :config
+;;   (load-theme 'gruber-darker t))
+(use-package naysayer-theme
   :demand t
-  :custom
-  (modus-themes-to-toggle '(modus-vivendi modus-operandi-tinted))
-  (modus-themes-common-palette-overrides
-   '((bg-line-number-active bg-main)
-     (bg-line-number-inactive bg-main)
-     (fringe unspecified)))
   :config
-  (modus-themes-load-theme 'modus-vivendi)
-  (define-key global-map (kbd "<f5>") #'modus-themes-toggle))
+  (load-theme 'naysayer t))
 
 ;; Dired
 (use-package dired-x
